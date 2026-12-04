@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="22" viewBox="0 0 80 22" role="img" aria-label="Open">
+  <style>
+    svg { color: #116329 } rect { fill: #dafbe1 }
+    @media (prefers-color-scheme: dark) { svg { color: #56d364 } rect { fill: #102f22 } }
+  </style>
+  <rect width="80" height="22" rx="11"/>
+  <g transform="translate(15 4) scale(.875)" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="3" cy="3" r="1.7"/><circle cx="3" cy="13" r="1.7"/><circle cx="13" cy="13" r="1.7"/><path d="M3 4.8v6.4M13 11V6a3 3 0 0 0-3-3H8m2-2L8 3l2 2"/></g>
+  <text x="34" y="15.2" fill="currentColor" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600">Open</text>
+</svg>

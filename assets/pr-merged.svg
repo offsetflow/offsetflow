@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="22" viewBox="0 0 80 22" role="img" aria-label="Merged">
+  <style>
+    svg { color: #6e40c9 } rect { fill: #f1e9ff }
+    @media (prefers-color-scheme: dark) { svg { color: #c6a0ff } rect { fill: #2b1d47 } }
+  </style>
+  <rect width="80" height="22" rx="11"/>
+  <g transform="translate(9 4) scale(.875)" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="3" cy="3" r="1.7"/><circle cx="3" cy="13" r="1.7"/><circle cx="13" cy="11" r="1.7"/><path d="M3 4.8v6.4M3 5c3 0 2 6 8 6"/></g>
+  <text x="28" y="15.2" fill="currentColor" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600">Merged</text>
+</svg>
